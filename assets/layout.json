@@ -1,0 +1,237 @@
+{
+  "units": "mm",
+  "coordinate_system": {
+    "x": "right on plan",
+    "y": "down on plan",
+    "z": "height above floor",
+    "three_js": "(x/1000,z/1000,y/1000), box center from footprint center; plan y maps to Three.js Z"
+  },
+  "confirmed": {
+    "footprint_width": 1800,
+    "footprint_length": 2700,
+    "nominal_cabinet_depth": 600,
+    "dishwasher_module_width": 450,
+    "sink_module_width": 600,
+    "hob_module_width": 600,
+    "wall_inside_faces": {
+      "back_y": 0,
+      "right_x": 1800
+    },
+    "tall_cabinet_height": 2650,
+    "countertop_top": 880,
+    "countertop_thickness": 15,
+    "upper_bottom": 1480,
+    "upper_top_including_top_trim": 2650,
+    "backsplash_clearance": 600,
+    "upper_row_height_including_top_trim": 1170,
+    "old_upper_front_widths_from_corner": [
+      600,
+      450,
+      450,
+      600
+    ]
+  },
+  "assumed_editable": {
+    "ceiling_height": 2700,
+    "plinth_height": 100,
+    "upper_depth": 350,
+    "wall_thickness_visual_only": 120,
+    "floor_preview_width": 3400,
+    "floor_preview_length": 3700,
+    "oven_height": 595,
+    "microwave_height": 380,
+    "microwave_center_z": 1670,
+    "old_oven_center_z": 1200,
+    "old_microwave_center_z": 1700,
+    "new_upper_front_widths_from_corner": [
+      450,
+      600,
+      450,
+      600
+    ]
+  },
+  "variants": {
+    "old": {
+      "base_and_tall": [
+        {
+          "id": "fridge",
+          "x": 0,
+          "y": 0,
+          "width": 600,
+          "depth": 600,
+          "front": "+y",
+          "kind": "tall_fridge"
+        },
+        {
+          "id": "tower",
+          "x": 600,
+          "y": 0,
+          "width": 600,
+          "depth": 600,
+          "front": "+y",
+          "kind": "tall_appliance",
+          "appliances": [
+            "oven",
+            "microwave"
+          ]
+        },
+        {
+          "id": "corner",
+          "x": 1200,
+          "y": 0,
+          "width": 600,
+          "depth": 600,
+          "front": "-x",
+          "kind": "base_corner"
+        },
+        {
+          "id": "hob",
+          "x": 1200,
+          "y": 600,
+          "width": 600,
+          "depth": 600,
+          "front": "-x",
+          "kind": "base_hob",
+          "appliances": [
+            "hob"
+          ]
+        },
+        {
+          "id": "drawers",
+          "x": 1200,
+          "y": 1200,
+          "width": 600,
+          "depth": 450,
+          "front": "-x",
+          "kind": "base_drawers"
+        },
+        {
+          "id": "dishwasher",
+          "x": 1200,
+          "y": 1650,
+          "width": 600,
+          "depth": 450,
+          "front": "-x",
+          "kind": "integrated_dishwasher"
+        },
+        {
+          "id": "sink",
+          "x": 1200,
+          "y": 2100,
+          "width": 600,
+          "depth": 600,
+          "front": "-x",
+          "kind": "base_sink"
+        }
+      ],
+      "upper_notes": "По эскизу производителя на длинной стене после угла верхние фасады 600/450/450/600; угловой узел и верхняя планка по референсу. Скрытая вытяжка над варочной. Сушка над мойкой."
+    },
+    "new": {
+      "base_and_tall": [
+        {
+          "id": "fridge",
+          "x": 0,
+          "y": 0,
+          "width": 600,
+          "depth": 600,
+          "front": "+y",
+          "kind": "tall_fridge"
+        },
+        {
+          "id": "prep",
+          "x": 600,
+          "y": 0,
+          "width": 600,
+          "depth": 600,
+          "front": "+y",
+          "kind": "base_drawers"
+        },
+        {
+          "id": "corner",
+          "x": 1200,
+          "y": 0,
+          "width": 600,
+          "depth": 600,
+          "front": "-x",
+          "kind": "base_corner"
+        },
+        {
+          "id": "drawers",
+          "x": 1200,
+          "y": 600,
+          "width": 600,
+          "depth": 450,
+          "front": "-x",
+          "kind": "base_drawers"
+        },
+        {
+          "id": "hob_oven",
+          "x": 1200,
+          "y": 1050,
+          "width": 600,
+          "depth": 600,
+          "front": "-x",
+          "kind": "base_hob_oven",
+          "appliances": [
+            "hob",
+            "oven"
+          ]
+        },
+        {
+          "id": "dishwasher",
+          "x": 1200,
+          "y": 1650,
+          "width": 600,
+          "depth": 450,
+          "front": "-x",
+          "kind": "integrated_dishwasher"
+        },
+        {
+          "id": "sink",
+          "x": 1200,
+          "y": 2100,
+          "width": 600,
+          "depth": 600,
+          "front": "-x",
+          "kind": "base_sink"
+        }
+      ],
+      "upper_microwave": {
+        "x": 600,
+        "y": 0,
+        "width": 600,
+        "depth_setting": "upper_depth",
+        "front": "+y",
+        "center_z_setting": "microwave_center_z",
+        "status": "proposed placement above former tower, left of hob from living room"
+      },
+      "upper_notes": "Предложение: верхние фасады правой ветки 450/600/450/600 для совмещения с новой варочной; не согласовано с мебельщиком. Встроенная вытяжка над варочной, сушка над мойкой. На короткой ветке над бывшей колонной шкаф с СВЧ; глубину и вентиляцию проверить по модели СВЧ."
+    }
+  },
+  "notes": [
+    "All footprints are rectangles in plan; for right wall module nominal front width equals depth field (plan y extent). No oven or microwave adds any base footprint.",
+    "Corner is counted once; its actual cabinet access/hardware, fillers, clearances and countertop template must be checked with furniture maker.",
+    "Высота потолка и размеры комнаты не обмерены. Возврат стены у мойки условный.",
+    "Точные декоры передать по материалам из договора; цвет на экране приблизительный, не заменяет образец."
+  ],
+  "source_notes": {
+    "manufacturer_dimensions.png": "Приложение №2, предварительный эскиз: 1800, 2700, 2650, 880, 600; нижний фасад возле угла подписан 550, а не 600. Не считать 50 мм подтвержденным добором. Сохранять номинальный план 600, запросить уточнение для производства.",
+    "manufacturer_interior.png": "500 мм и 330 мм — вертикальные размеры отделений; не глубина верхних шкафов. Верхняя сушка Siena в базе 600; вытяжка встроенная на старом эскизе.",
+    "manufacturer_materials.png": "Фасады и детали по эскизу и заданию в приложении №1.",
+    "height_policy": "2650 — высота мебели, не потолка. 1170 — расчетная высота верхнего ряда вместе с планкой; высота отдельного корпуса и планки не подписана. Глубина верхних, цоколь, монтажные зазоры, модели техники и высота потолка не подтверждены."
+  },
+  "materials": {
+    "wood_front": "ЛМДФ Дуб Каселла коричневый Egger",
+    "light_front": "МДФ Emdiway Кашемир",
+    "carcass": "ЛДСП Теффи Lamarty",
+    "countertop": "Белый кварцевый агломерат, 15 мм",
+    "handles": "Профиль Gola чёрный матовый; верхние открываются за фасад (укороченное дно)",
+    "lighting": "Врезная подсветка, нейтральное свечение; ориентир 4000 K, не спецификация",
+    "hinges": "DTC с доводчиками",
+    "drawers": "Unihopper с доводчиками",
+    "dish_rack": "Siena, верхняя база 600 мм",
+    "organizer": "Белый пластик",
+    "backsplash": "Не указан в спецификации; визуальный ориентир из референса",
+    "floor": "Визуальный ориентир из референса"
+  }
+}
